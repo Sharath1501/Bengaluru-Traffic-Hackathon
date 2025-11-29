@@ -1,0 +1,26 @@
+# Large files
+*.zip
+*.tar.gz
+*.rar
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Datasets
+dataset/
+dataset_annotated/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Project specific
+runs/
+.DS_Store
